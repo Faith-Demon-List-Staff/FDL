@@ -8,5 +8,11 @@
     "percentToQualify": "73",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "Puke",
+            "link": "https://youtu.be/aFHgMrM8pYw",
+            "percent": 100,
+            "hz": 480
+        }
     ]
 }
