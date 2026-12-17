@@ -13,6 +13,12 @@
             "link": "https://www.youtube.com/watch?v=AQRM2zltlNY",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "APerson",
+            "link": "https://youtu.be/B0d76wVNzGM",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
