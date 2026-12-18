@@ -8,5 +8,11 @@
     "percentToQualify": "70",
     "password": "Free To Copy",
     "records": [
+             {
+            "user": "Puke",
+            "link": "https://www.instagram.com/share/GK70aJzOV",
+            "percent": 100,
+            "hz": 480
+        }
     ]
 }
